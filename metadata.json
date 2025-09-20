@@ -1,0 +1,5 @@
+{
+  "name": "Supabase Auth with Netlify",
+  "description": "A clean and modern login and registration page template built with React, TypeScript, and Tailwind CSS, ready to be deployed on Netlify with Supabase as the backend.",
+  "requestFramePermissions": []
+}
